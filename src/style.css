@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top, #0f3057 0%, #071421 60%, #02070f 100%);
+  color: #e2e8f0;
+  text-align: center;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  gap: 20px;
+}
+
+.app h1 {
+  margin: 0 0 10px;
+  color: #c7d2fe;
+  font-size: clamp(1.4rem, 2vw, 2.4rem);
+  text-shadow: 0 0 18px rgba(56, 189, 248, 0.5);
+}
+
+.dashboard,
+.login,
+.game,
+.leaderboard {
+  width: min(1100px, 100%);
+  background: rgba(7, 18, 38, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.65);
+  padding: 28px;
+}
+
+.dashboard h2,
+.login h2 {
+  margin-top: 0;
+  color: #38bdf8;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.stat-card {
+  background: rgba(19, 56, 99, 0.95);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: left;
+}
+
+.stat-card h3 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #96cdfb;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+button {
+  margin: 0;
+  padding: 12px 18px;
+  border: 1px solid #38bdf8;
+  border-radius: 10px;
+  outline: none;
+  background: linear-gradient(130deg, #0f172a 45%, #135eab 100%);
+  color: white;
+  font-weight: 600;
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+button:hover {
+  background: linear-gradient(130deg, #38bdf8, #0ea5e9);
+  color: #020617;
+  transform: translateY(-1px);
+}
+
+input {
+  padding: 8px;
+  margin: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.85);
+  background: #0b1220;
+  color: #e2e8f0;
+}
+
+.error-message {
+  background: rgba(220, 38, 38, 0.13);
+  border: 1px solid rgba(244, 63, 94, 0.6);
+  color: #fecaca;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 14px;
+}
+
+.game, .leaderboard, .login {
+  margin-top: 20px;
+}
+
+/* Pulse animation for level-up message */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+/* Level progression styling */
+.level-progress {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.level-progress-bar {
+  height: 12px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
