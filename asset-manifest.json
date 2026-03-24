@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/inbox-under-attack/static/css/main.ab75dfbd.css",
+    "main.js": "/inbox-under-attack/static/js/main.29fe061e.js",
+    "static/js/453.3d6b7038.chunk.js": "/inbox-under-attack/static/js/453.3d6b7038.chunk.js",
+    "index.html": "/inbox-under-attack/index.html",
+    "main.ab75dfbd.css.map": "/inbox-under-attack/static/css/main.ab75dfbd.css.map",
+    "main.29fe061e.js.map": "/inbox-under-attack/static/js/main.29fe061e.js.map",
+    "453.3d6b7038.chunk.js.map": "/inbox-under-attack/static/js/453.3d6b7038.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab75dfbd.css",
+    "static/js/main.29fe061e.js"
+  ]
+}
